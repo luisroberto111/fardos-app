@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npx create-next-app@latest fardos-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npx create-next-app@latest fardos-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Bash(npx create-next-app@latest fardos-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --use-npm --no-turbopack)",
+      "Bash(printf 'n\\\\nn\\\\n')",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(yes '')",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx tsc:*)",
+      "Bash(xargs sed:*)",
+      "Bash(grep -rn 'left-3.*text-gray-400.*text-sm.*>\\\\$<' \"/Users/roberto_collao/Desktop/Claude app/fardos-app/src\" --include=\"*.tsx\" -l)"
+    ]
+  }
+}
